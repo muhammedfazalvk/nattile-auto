@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nattile Auto — easy local auto-rickshaw booking for rural Kerala." />
+  <title>Nattile Auto | നാട്ടിലെ ഓട്ടോ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Nattile Auto home">
+      <span class="brand-mark">നാ</span>
+      <span><strong>Nattile Auto</strong><small>നാട്ടിലെ ഓട്ടോ</small></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#how">How it works</a><a href="#benefits">Why Nattile Auto</a><a href="#driver">For drivers</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-toggle" id="languageToggle" type="button">മലയാളം</button>
+      <a class="driver-link" href="#driver" data-en="Drive with us" data-ml="ഡ്രൈവറായി ചേരൂ">Drive with us</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span><span data-en="YOUR VILLAGE. YOUR RIDE." data-ml="നിങ്ങളുടെ നാട്. നിങ്ങളുടെ യാത്ര.">YOUR VILLAGE. YOUR RIDE.</span></div>
+        <h1 data-en="Your local ride,<br><em>just a tap away.</em>" data-ml="നാട്ടിലെ യാത്ര ഇനി<br><em>വിരൽത്തുമ്പിൽ.</em>">Your local ride,<br><em>just a tap away.</em></h1>
+        <p class="hero-description" data-en="Book a nearby auto with ease. Connecting passengers and trusted local drivers across rural Kerala." data-ml="അടുത്തുള്ള ഓട്ടോ ഇനി എളുപ്പത്തിൽ ബുക്ക് ചെയ്യാം. കേരളത്തിലെ ഗ്രാമങ്ങളിലെ യാത്രക്കാരെയും വിശ്വസ്തരായ ഓട്ടോ ഡ്രൈവർമാരെയും ബന്ധിപ്പിക്കുന്നു.">Book a nearby auto with ease. Connecting passengers and trusted local drivers across rural Kerala.</p>
+        <div class="hero-points">
+          <span><b>✓</b><span data-en="Local drivers" data-ml="നാട്ടിലെ ഡ്രൈവർമാർ">Local drivers</span></span>
+          <span><b>✓</b><span data-en="Simple booking" data-ml="എളുപ്പത്തിലുള്ള ബുക്കിംഗ്">Simple booking</span></span>
+          <span><b>✓</b><span data-en="Made for Kerala" data-ml="കേരളത്തിനായി ഒരുക്കിയത്">Made for Kerala</span></span>
+        </div>
+      </div>
+
+      <div class="booking-card" id="book">
+        <div class="card-heading">
+          <div><span class="card-kicker" data-en="LET'S GET YOU MOVING" data-ml="യാത്ര തുടങ്ങാം">LET'S GET YOU MOVING</span><h2 data-en="Book an auto" data-ml="ഓട്ടോ ബുക്ക് ചെയ്യാം">Book an auto</h2></div>
+          <div class="auto-icon">🛺</div>
+        </div>
+        <form id="bookingForm">
+          <label for="pickup" data-en="Pickup location" data-ml="എവിടെ നിന്നാണ്?">Pickup location</label>
+          <div class="field-wrap"><span class="field-dot pickup-dot"></span><input id="pickup" required placeholder="e.g. Vadakara bus stand" data-en-placeholder="e.g. Vadakara bus stand" data-ml-placeholder="ഉദാ: വടകര ബസ് സ്റ്റാൻഡ്"></div>
+          <div class="route-line"></div>
+          <label for="destination" data-en="Drop location" data-ml="എവിടേക്കാണ്?">Drop location</label>
+          <div class="field-wrap"><span class="field-dot drop-dot"></span><input id="destination" required placeholder="e.g. Your home / town" data-en-placeholder="e.g. Your home / town" data-ml-placeholder="ഉദാ: വീട് / ടൗൺ"></div>
+          <div class="form-row">
+            <div><label for="when" data-en="When?" data-ml="എപ്പോൾ?">When?</label><select id="when"><option value="now" data-en="Ride now" data-ml="ഇപ്പോൾ">Ride now</option><option value="later" data-en="Schedule later" data-ml="പിന്നീട്">Schedule later</option></select></div>
+            <div><label for="passengers" data-en="Passengers" data-ml="യാത്രക്കാർ">Passengers</label><select id="passengers"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+          </div>
+          <button class="primary-button" type="submit"><span data-en="Find an auto" data-ml="ഓട്ടോ കണ്ടെത്തുക">Find an auto</span><span>→</span></button>
+          <p class="demo-note" data-en="Demo booking · No payment or real driver dispatch" data-ml="ഡെമോ ബുക്കിംഗ് · പണമിടപാടോ യഥാർത്ഥ ഡ്രൈവർ അലർട്ടോ ഇല്ല">Demo booking · No payment or real driver dispatch</p>
+        </form>
+      </div>
+      <div class="hero-stamp"><span>കേരളം</span><strong>നമ്മുടെ നാട്,<br>നമ്മുടെ യാത്ര</strong></div>
+    </section>
+
+    <section class="trust-strip" id="benefits">
+      <div><strong>01</strong><span data-en="Built for village routes" data-ml="ഗ്രാമീണ റോഡുകൾക്കായി">Built for village routes</span></div>
+      <div><strong>02</strong><span data-en="Connect with local drivers" data-ml="പ്രാദേശിക ഡ്രൈവർമാരുമായി ബന്ധപ്പെടാം">Connect with local drivers</span></div>
+      <div><strong>03</strong><span data-en="Easy for everyone" data-ml="എല്ലാവർക്കും എളുപ്പം">Easy for everyone</span></div>
+    </section>
+
+    <section class="section how-section" id="how">
+      <div class="section-intro"><span class="section-tag" data-en="THREE SIMPLE STEPS" data-ml="മൂന്ന് എളുപ്പ ഘട്ടങ്ങൾ">THREE SIMPLE STEPS</span><h2 data-en="From your doorstep<br>to your destination." data-ml="വീട്ടുപടിക്കൽ നിന്ന്<br>ലക്ഷ്യസ്ഥാനത്തേക്ക്.">From your doorstep<br>to your destination.</h2><p data-en="No complicated process. Just tell us where you are and where you need to go." data-ml="സങ്കീർണ്ണമായ നടപടികളില്ല. നിങ്ങൾ എവിടെയാണെന്നും എവിടേക്ക് പോകണമെന്നും മാത്രം പറയൂ.">No complicated process. Just tell us where you are and where you need to go.</p></div>
+      <div class="steps">
+        <article class="step-card"><div class="step-number">01</div><div class="step-emoji">📍</div><h3 data-en="Choose your locations" data-ml="സ്ഥലങ്ങൾ തിരഞ്ഞെടുക്കൂ">Choose your locations</h3><p data-en="Enter your pickup point and destination." data-ml="യാത്ര തുടങ്ങുന്ന സ്ഥലവും ലക്ഷ്യസ്ഥാനവും നൽകൂ.">Enter your pickup point and destination.</p></article>
+        <article class="step-card"><div class="step-number">02</div><div class="step-emoji">🛺</div><h3 data-en="Find a nearby auto" data-ml="അടുത്തുള്ള ഓട്ടോ കണ്ടെത്തൂ">Find a nearby auto</h3><p data-en="Connect with an auto driver from your area." data-ml="നിങ്ങളുടെ പ്രദേശത്തെ ഓട്ടോ ഡ്രൈവറുമായി ബന്ധപ്പെടൂ.">Connect with an auto driver from your area.</p></article>
+        <article class="step-card"><div class="step-number">03</div><div class="step-emoji">🌴</div><h3 data-en="Enjoy your ride" data-ml="സന്തോഷത്തോടെ യാത്ര ചെയ്യൂ">Enjoy your ride</h3><p data-en="Meet your driver and travel to your destination." data-ml="ഡ്രൈവറെ കണ്ടുമുട്ടി ലക്ഷ്യസ്ഥാനത്തേക്ക് യാത്ര ചെയ്യൂ.">Meet your driver and travel to your destination.</p></article>
+      </div>
+    </section>
+
+    <section class="driver-banner" id="driver">
+      <div class="driver-art">🛺</div>
+      <div><span class="section-tag light-tag" data-en="ARE YOU AN AUTO DRIVER?" data-ml="നിങ്ങൾ ഒരു ഓട്ടോ ഡ്രൈവറാണോ?">ARE YOU AN AUTO DRIVER?</span><h2 data-en="Bring more local rides<br>your way." data-ml="കൂടുതൽ യാത്രകൾ<br>നിങ്ങളിലേക്ക് എത്തട്ടെ.">Bring more local rides<br>your way.</h2><p data-en="Join the Nattile Auto community and help people in your area travel with ease." data-ml="നാട്ടിലെ ഓട്ടോ കൂട്ടായ്മയിൽ ചേരൂ. നിങ്ങളുടെ നാട്ടിലെ ആളുകൾക്ക് യാത്ര എളുപ്പമാക്കൂ.">Join the Nattile Auto community and help people in your area travel with ease.</p><a class="light-button" href="mailto:hello@nattileauto.example?subject=Driver%20registration" data-en="Register as a driver" data-ml="ഡ്രൈവറായി രജിസ്റ്റർ ചെയ്യൂ">Register as a driver <span>↗</span></a></div>
+    </section>
+
+    <section class="closing-note"><div class="closing-leaf">✳</div><h2 data-en="Small trips. Stronger communities." data-ml="ചെറിയ യാത്രകൾ. കരുത്തുറ്റ നാട്ടുകൂട്ടങ്ങൾ.">Small trips. Stronger communities.</h2><p data-en="Made with care for the roads and people of Kerala." data-ml="കേരളത്തിന്റെ വഴികൾക്കും നാട്ടുകാർക്കുമായി സ്നേഹത്തോടെ.">Made with care for the roads and people of Kerala.</p></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">നാ</span><span><strong>Nattile Auto</strong><small>നാട്ടിലെ ഓട്ടോ</small></span></a><span>© 2026 Nattile Auto · <span data-en="A local ride initiative" data-ml="നാട്ടിലെ യാത്രാ സംരംഭം">A local ride initiative</span></span><a href="mailto:hello@nattileauto.example">Contact</a></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
